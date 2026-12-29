@@ -12,34 +12,57 @@ Part of **Aster — your digital companion.**
 
 ## Screenshots
 
+### Music and streaming
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/music.jpg"><img src="screenshots/music.jpg" width="210" alt="Music library — list view"></a><br><strong>Music library — list view</strong></td>
+    <td align="center" valign="top"><a href="screenshots/streaming.jpg"><img src="screenshots/streaming.jpg" width="210" alt="Streaming player and bookmarks"></a><br><strong>Streaming player and bookmarks</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/music-player.jpg"><img src="screenshots/music-player.jpg" width="210" alt="Music player"></a><br><strong>Music player</strong></td>
+    <td align="center" valign="top"><a href="screenshots/music-albums.jpg"><img src="screenshots/music-albums.jpg" width="210" alt="Music library — artwork grid"></a><br><strong>Music library — artwork grid</strong></td>
+  </tr>
+</table>
+
+### Movies and sound
+
 <table>
   <tr>
     <td align="center" valign="top"><a href="screenshots/library.jpg"><img src="screenshots/library.jpg" width="210" alt="Video library"></a><br><strong>Video library</strong></td>
     <td align="center" valign="top"><a href="screenshots/player.jpg"><img src="screenshots/player.jpg" width="210" alt="Video playback"></a><br><strong>Video playback</strong></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="screenshots/music-player.jpg"><img src="screenshots/music-player.jpg" width="210" alt="Music player"></a><br><strong>Music player</strong></td>
+    <td align="center" valign="top"><a href="screenshots/sound-studio-player.jpg"><img src="screenshots/sound-studio-player.jpg" width="210" alt="Sound Studio — equalizer"></a><br><strong>Sound Studio — equalizer</strong></td>
     <td align="center" valign="top"><a href="screenshots/visual-heritage.jpg"><img src="screenshots/visual-heritage.jpg" width="210" alt="Heritage — analog stereo VU meters"></a><br><strong>Heritage — analog stereo VU meters</strong></td>
   </tr>
 </table>
 
-<details>
-<summary>More screenshots — Sound Studio, Streaming, Coats and Furs</summary>
+### Coats and Furs
 
 <table>
   <tr>
-    <td align="center" valign="top"><a href="screenshots/sound-studio-player.jpg"><img src="screenshots/sound-studio-player.jpg" width="210" alt="Sound Studio — equalizer"></a><br><strong>Sound Studio — equalizer</strong></td>
-    <td align="center" valign="top"><a href="screenshots/streaming.jpg"><img src="screenshots/streaming.jpg" width="210" alt="Streaming and bookmarks"></a><br><strong>Streaming and bookmarks</strong></td>
+    <td align="center" valign="top"><a href="screenshots/coats.jpg"><img src="screenshots/coats.jpg" width="210" alt="Aster Coats — themes"></a><br><strong>Aster Coats — themes</strong></td>
+    <td align="center" valign="top"><a href="screenshots/coat-studio.jpg"><img src="screenshots/coat-studio.jpg" width="210" alt="Coat Studio — theme editor"></a><br><strong>Coat Studio — theme editor</strong></td>
   </tr>
   <tr>
-    <td align="center" valign="top"><a href="screenshots/coats.jpg"><img src="screenshots/coats.jpg" width="210" alt="Aster Coats — themes"></a><br><strong>Aster Coats — themes</strong></td>
     <td align="center" valign="top"><a href="screenshots/furs.jpg"><img src="screenshots/furs.jpg" width="210" alt="Aster Furs — visualizers"></a><br><strong>Aster Furs — visualizers</strong></td>
+    <td align="center" valign="top"><a href="screenshots/fur-studio.jpg"><img src="screenshots/fur-studio.jpg" width="210" alt="Fur Studio — visualizer editor"></a><br><strong>Fur Studio — visualizer editor</strong></td>
   </tr>
 </table>
 
-</details>
+### Landscape layout
 
-*Illustrative app screenshots with demonstration media and sample stream addresses. Select an image for its full size.*
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/music-heritage-landscape.jpg"><img src="screenshots/music-heritage-landscape.jpg" width="680" alt="Heritage in landscape"></a><br><strong>Heritage in landscape</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/streaming-landscape.jpg"><img src="screenshots/streaming-landscape.jpg" width="680" alt="Streaming in landscape — player and bookmarks side by side"></a><br><strong>Streaming in landscape — player and bookmarks side by side</strong></td>
+  </tr>
+</table>
+
+*Screens from the M6.2 test edition, rendered from the app interface with demonstration media and sample stream addresses. Select an image for its full size.*
 
 ## Everything you need in a media player
 

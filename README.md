@@ -10,6 +10,37 @@ Part of **Aster — your digital companion.**
 
 > **Development status:** the free offline edition has reached its feature-freeze stage. Test builds have been used on a physical Android phone; public installation packages have not yet been published here.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/library.jpg"><img src="screenshots/library.jpg" width="210" alt="Video library"></a><br><strong>Video library</strong></td>
+    <td align="center" valign="top"><a href="screenshots/player.jpg"><img src="screenshots/player.jpg" width="210" alt="Video playback"></a><br><strong>Video playback</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/music-player.jpg"><img src="screenshots/music-player.jpg" width="210" alt="Music player"></a><br><strong>Music player</strong></td>
+    <td align="center" valign="top"><a href="screenshots/visual-heritage.jpg"><img src="screenshots/visual-heritage.jpg" width="210" alt="Heritage — analog stereo VU meters"></a><br><strong>Heritage — analog stereo VU meters</strong></td>
+  </tr>
+</table>
+
+<details>
+<summary>More screenshots — Sound Studio, Streaming, Coats and Furs</summary>
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/sound-studio-player.jpg"><img src="screenshots/sound-studio-player.jpg" width="210" alt="Sound Studio — equalizer"></a><br><strong>Sound Studio — equalizer</strong></td>
+    <td align="center" valign="top"><a href="screenshots/streaming.jpg"><img src="screenshots/streaming.jpg" width="210" alt="Streaming and bookmarks"></a><br><strong>Streaming and bookmarks</strong></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><a href="screenshots/coats.jpg"><img src="screenshots/coats.jpg" width="210" alt="Aster Coats — themes"></a><br><strong>Aster Coats — themes</strong></td>
+    <td align="center" valign="top"><a href="screenshots/furs.jpg"><img src="screenshots/furs.jpg" width="210" alt="Aster Furs — visualizers"></a><br><strong>Aster Furs — visualizers</strong></td>
+  </tr>
+</table>
+
+</details>
+
+*Illustrative app screenshots with demonstration media and sample stream addresses. Select an image for its full size.*
+
 ## Everything you need in a media player
 
 | Area | Features |

@@ -1,0 +1,18 @@
+{
+  "format": "aster-coat",
+  "version": 1,
+  "name": "Cobalt Ink",
+  "author": "Aster",
+  "colors": {
+    "background": "#0C1830",
+    "surface": "#132342",
+    "elevatedSurface": "#1B3053",
+    "border": "#3F5883",
+    "text": "#F1F6FF",
+    "textSecondary": "#BDCFEA",
+    "accent": "#88CDFF"
+  },
+  "cornerRadius": 10,
+  "headings": "sans",
+  "buttons": "round"
+}

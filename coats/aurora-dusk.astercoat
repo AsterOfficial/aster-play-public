@@ -1,0 +1,18 @@
+{
+  "format": "aster-coat",
+  "version": 1,
+  "name": "Aurora Dusk",
+  "author": "Aster",
+  "colors": {
+    "background": "#101323",
+    "surface": "#1B1A35",
+    "elevatedSurface": "#2C2149",
+    "border": "#594779",
+    "text": "#F7F2FF",
+    "textSecondary": "#D7C5F4",
+    "accent": "#C5A3FF"
+  },
+  "cornerRadius": 12,
+  "headings": "sans",
+  "buttons": "round"
+}

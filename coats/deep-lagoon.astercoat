@@ -1,0 +1,18 @@
+{
+  "format": "aster-coat",
+  "version": 1,
+  "name": "Deep Lagoon",
+  "author": "Aster",
+  "colors": {
+    "background": "#081E25",
+    "surface": "#0F2C35",
+    "elevatedSurface": "#163A3E",
+    "border": "#41666C",
+    "text": "#EDFDF8",
+    "textSecondary": "#B7DAD3",
+    "accent": "#68E4CC"
+  },
+  "cornerRadius": 10,
+  "headings": "sans",
+  "buttons": "round"
+}

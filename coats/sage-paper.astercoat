@@ -1,0 +1,18 @@
+{
+  "format": "aster-coat",
+  "version": 1,
+  "name": "Sage Paper",
+  "author": "Aster",
+  "colors": {
+    "background": "#E9EFE4",
+    "surface": "#F5F8F2",
+    "elevatedSurface": "#DCE8D6",
+    "border": "#A0B39E",
+    "text": "#172D22",
+    "textSecondary": "#3F5949",
+    "accent": "#286340"
+  },
+  "cornerRadius": 12,
+  "headings": "serif",
+  "buttons": "round"
+}

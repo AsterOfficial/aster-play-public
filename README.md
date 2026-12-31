@@ -101,7 +101,7 @@ Aster Play brings back the pleasure of personalizing a media player.
 
 Explore built-in Coats such as **Aster Midnight**, **Classic Blue**, **Retro Graphite**, **Aster Paper**, **AMOLED Black** and **Aster Heritage**. Built-in Furs include **Copper Bars**, **Ivory Meters** and **Night Garden**.
 
-Coat and Fur files are data-only configuration formats, not executable plug-ins. You can create, export and share your own designs. A Fur changes how the audio is visualized, not how it sounds. Additional community and official packs are a future possibility.
+Coat and Fur files are data-only configuration formats, not executable plug-ins. You can create, export and share your own designs. A Fur changes how the audio is visualized, not how it sounds. **[Download eight free Aster Coats](coats/README.md)** — solid-color and gradient-inspired palettes for manual `.astercoat` import. No account required.
 
 ## Streaming, when you want it
 
@@ -147,7 +147,7 @@ Format availability, resolution, HDR and multichannel audio depend on the phone'
 | Sound Studio, visualization, Streaming and Coats | Implemented in the test edition |
 | Furs and offline Help & Guide | Implemented in the final offline test milestone |
 | Unified Aster Account and Drama service | Planned; not publicly available |
-| Additional official and community design packs | Future possibility |
+| Additional official and community design packs | First eight free downloadable Coats available; more planned |
 | Production Android release | Pending final validation and release signing |
 
 The dedicated **Drama** area is intended for a future authorized content service, with room for entertainment, educational videos and other original programming. It is not required for using your own media. Aster Play is not a YouTube downloader or a tool for bypassing content protections.

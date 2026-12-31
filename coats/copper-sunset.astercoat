@@ -1,0 +1,18 @@
+{
+  "format": "aster-coat",
+  "version": 1,
+  "name": "Copper Sunset",
+  "author": "Aster",
+  "colors": {
+    "background": "#211219",
+    "surface": "#37201F",
+    "elevatedSurface": "#4B2B21",
+    "border": "#754A3A",
+    "text": "#FFF3E5",
+    "textSecondary": "#E8C5A9",
+    "accent": "#FFC17C"
+  },
+  "cornerRadius": 7,
+  "headings": "serif",
+  "buttons": "match"
+}

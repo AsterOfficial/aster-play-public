@@ -1,0 +1,18 @@
+{
+  "format": "aster-coat",
+  "version": 1,
+  "name": "Lilac Dawn",
+  "author": "Aster",
+  "colors": {
+    "background": "#F1EAF9",
+    "surface": "#FCF5FC",
+    "elevatedSurface": "#E8DCEF",
+    "border": "#B9A4CF",
+    "text": "#2F2340",
+    "textSecondary": "#594568",
+    "accent": "#70439B"
+  },
+  "cornerRadius": 14,
+  "headings": "serif",
+  "buttons": "round"
+}

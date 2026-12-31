@@ -1,0 +1,18 @@
+{
+  "format": "aster-coat",
+  "version": 1,
+  "name": "Graphite Silver",
+  "author": "Aster",
+  "colors": {
+    "background": "#141619",
+    "surface": "#1D2023",
+    "elevatedSurface": "#292C30",
+    "border": "#464A50",
+    "text": "#F6F7F8",
+    "textSecondary": "#BFC5CC",
+    "accent": "#DAE2EA"
+  },
+  "cornerRadius": 8,
+  "headings": "sans",
+  "buttons": "match"
+}

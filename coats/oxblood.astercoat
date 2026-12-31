@@ -1,0 +1,18 @@
+{
+  "format": "aster-coat",
+  "version": 1,
+  "name": "Oxblood",
+  "author": "Aster",
+  "colors": {
+    "background": "#241318",
+    "surface": "#2E1920",
+    "elevatedSurface": "#382029",
+    "border": "#633846",
+    "text": "#FFF2F4",
+    "textSecondary": "#E6BBC5",
+    "accent": "#FF9EA8"
+  },
+  "cornerRadius": 6,
+  "headings": "serif",
+  "buttons": "match"
+}
